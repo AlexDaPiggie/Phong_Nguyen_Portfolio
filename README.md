@@ -1,32 +1,40 @@
-# React + TypeScript + Vite
+# [Phong Nguyen - Portfolio Website](https://phongnguyen.vercel.app/)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal engineering portfolio website built with Vite, React, and TypeScript featuring clean typography, warm minimalist aesthetic, responsive layouts, and project showcases.
 
-Currently, two official plugins are available:
+## Live Website
+- **URL**: [https://phongnguyen.vercel.app/](https://phongnguyen.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- **Framework**: React 19 + TypeScript
+- **Bundler**: Vite
+- **Styling**: Modern CSS3 (CSS Variables, Flexbox, CSS Grid)
+- **Linter**: Oxlint
 
-## React Compiler
+## Project Structure
+- [`src/App.tsx`](src/App.tsx) - Main application component layout
+- [`src/data/projects.ts`](src/data/projects.ts) - Project data and technical metrics
+- [`src/data/skills.ts`](src/data/skills.ts) - Technical skills categories
+- [`src/data/education.ts`](src/data/education.ts) - Academic background and leadership
+- [`src/data/profile.ts`](src/data/profile.ts) - Bio and contact details
+- [`src/index.css`](src/index.css) - Design tokens, typography, and styling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Local Development
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Build for production:
+```bash
+npm run build
+```
+
+---
+
+## Author
+- **Phong Nguyen (Alex)**
+- GitHub: [@AlexDaPiggie](https://github.com/AlexDaPiggie)
+- LinkedIn: [Hoai Phong Nguyen](https://www.linkedin.com/in/hoai-phong-nguyen-9367a4384/)
+- Portfolio: [Phong Nguyen](https://phongnguyen.vercel.app/)
