@@ -33,7 +33,7 @@ export interface ProfileInfo {
   name: string;
   preferredName?: string;
   title: string;
-  targetRole: string;
+  targetRole?: string;
   location: string;
   availability: string;
   email: string;
@@ -41,7 +41,7 @@ export interface ProfileInfo {
   github: string;
   linkedin: string;
   summaryBullets: string[];
-  stats: {
+  stats?: {
     label: string;
     value: string;
   }[];
