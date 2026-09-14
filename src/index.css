@@ -2,7 +2,7 @@
    Design Tokens & CSS Variables (Clean White & Wheat Minimalist Palette)
    ========================================================================== */
 :root {
-  /* Color Palette: Subtle white-to-wheat gradient */
+  /* Subtle White-to-Wheat gradient background */
   --bg-gradient: linear-gradient(
     180deg,
     #ffffff 0%,
@@ -14,17 +14,17 @@
   --card-bg: #ffffff;
   --card-bg-subtle: #faf8f5;
 
-  /* Text Colors: Crisp, high-contrast monochrome */
+  /* High-contrast Monochrome Text */
   --text-main: #18181b;
   --text-secondary: #3f3f46;
   --text-muted: #71717a;
   --text-light: #a1a1aa;
 
-  /* Borders & Accents: Subtle neutral hairline */
+  /* Subtle Hairline Borders */
   --border: #e4dcd0;
   --border-subtle: rgba(24, 24, 27, 0.08);
 
-  /* Clean Monochrome Accents */
+  /* Clean Monochrome Elements */
   --accent-primary: #18181b;
   --accent-hover: #27272a;
   --badge-bg: #f4eee2;
@@ -50,7 +50,7 @@
 }
 
 /* ==========================================================================
-   Base & Reset Styles
+   Base Reset
    ========================================================================== */
 * {
   box-sizing: border-box;
@@ -168,7 +168,7 @@ button {
 }
 
 /* ==========================================================================
-   Buttons & UI Elements
+   Buttons
    ========================================================================== */
 .btn {
   display: inline-flex;
@@ -214,10 +214,10 @@ button {
 }
 
 /* ==========================================================================
-   Hero Section
+   Hero Section & Stats
    ========================================================================== */
 .hero {
-  padding: 70px 0 60px;
+  padding: 60px 0 54px;
 }
 
 .hero-container {
@@ -231,6 +231,16 @@ button {
   flex: 1;
 }
 
+.target-role-badge {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
 .hero-title {
   font-family: var(--font-heading);
   font-size: 2.85rem;
@@ -238,7 +248,7 @@ button {
   letter-spacing: -0.03em;
   color: var(--text-main);
   line-height: 1.15;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .highlight-text {
@@ -248,10 +258,10 @@ button {
 }
 
 .hero-subtitle {
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   color: var(--text-secondary);
   line-height: 1.65;
-  margin-bottom: 24px;
+  margin-bottom: 20px;
   max-width: 620px;
 }
 
@@ -261,7 +271,7 @@ button {
   gap: 18px;
   font-size: 0.92rem;
   color: var(--text-muted);
-  margin-bottom: 28px;
+  margin-bottom: 24px;
 }
 
 .meta-item {
@@ -273,6 +283,40 @@ button {
 .meta-item a:hover {
   color: var(--text-main);
   text-decoration: underline;
+}
+
+/* Stats Row */
+.hero-stats-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.stat-pill-card {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-number {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text-main);
+  letter-spacing: -0.02em;
+}
+
+.stat-label {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 600;
 }
 
 .hero-actions {
@@ -613,15 +657,63 @@ button {
   background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 30px;
+  padding: 28px;
   box-shadow: var(--shadow-sm);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
 }
 
 .project-card:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
   border-color: #c9bea9;
+}
+
+/* Browser Window Preview Bar */
+.project-preview-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 14px;
+  background: var(--card-bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 18px;
+}
+
+.preview-window-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.window-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #a1a1aa;
+}
+
+.preview-url-box {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.preview-live-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 7px;
+  border-radius: 3px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  white-space: nowrap;
 }
 
 .project-card-header {
@@ -637,15 +729,33 @@ button {
   flex-wrap: wrap;
 }
 
+.badge-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .project-badge {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  padding: 3px 10px;
+  padding: 3px 9px;
   border-radius: 4px;
   background: var(--badge-bg);
   color: var(--badge-text);
+  border: 1px solid var(--border);
+}
+
+.metric-badge {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: #ffffff;
+  color: var(--text-main);
   border: 1px solid var(--border);
 }
 
@@ -673,6 +783,16 @@ button {
   background: var(--accent-primary);
   color: #ffffff;
   border-color: var(--accent-primary);
+}
+
+.project-link-btn.primary-live-btn {
+  background: var(--accent-primary);
+  color: #ffffff;
+  border-color: var(--accent-primary);
+}
+
+.project-link-btn.primary-live-btn:hover {
+  background: var(--accent-hover);
 }
 
 .project-card-title {
@@ -897,13 +1017,11 @@ button {
   }
 
   .hero-subtitle {
-    margin: 0 auto 24px;
+    margin: 0 auto 20px;
   }
 
-  .hero-meta {
-    justify-content: center;
-  }
-
+  .hero-meta,
+  .hero-stats-row,
   .hero-actions {
     justify-content: center;
   }

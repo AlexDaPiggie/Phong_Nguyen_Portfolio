@@ -3,6 +3,8 @@ export interface Project {
   title: string;
   category: 'all' | 'rag' | 'cv' | 'ml' | 'systems';
   categoryLabel: string;
+  keyMetric?: string;
+  displayUrl?: string;
   description: string;
   bullets: string[];
   techStack: string[];
@@ -31,10 +33,16 @@ export interface ProfileInfo {
   name: string;
   preferredName?: string;
   title: string;
+  targetRole: string;
   location: string;
+  availability: string;
   email: string;
   phone: string;
   github: string;
   linkedin: string;
   summaryBullets: string[];
+  stats: {
+    label: string;
+    value: string;
+  }[];
 }

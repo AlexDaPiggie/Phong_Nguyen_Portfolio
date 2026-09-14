@@ -6,6 +6,8 @@ export const projectsData: Project[] = [
     title: 'De Anza College AI Assistant Chatbot',
     category: 'rag',
     categoryLabel: 'RAG & GenAI',
+    keyMetric: '12 Models Benchmarked • Sub-second Latency',
+    displayUrl: 'dachatbot.com',
     description:
       'Full-stack RAG assistant built to answer students’ questions about De Anza College academics, courses registration, financial aid, and transfer agreements.',
     techStack: [
@@ -36,6 +38,8 @@ export const projectsData: Project[] = [
     title: 'LinkedIn Job Description Generative AI',
     category: 'rag',
     categoryLabel: 'RAG & GenAI',
+    keyMetric: '22 Models Benchmarked • Pydantic Zero-Hallucination',
+    displayUrl: 'linkedingenai.com',
     description:
       'Production GenAI web app to generate structured, LinkedIn-ready job descriptions from brief user prompts or uploaded documents.',
     techStack: [
@@ -66,6 +70,8 @@ export const projectsData: Project[] = [
     title: 'Rolex Finder Computer Vision Pipeline',
     category: 'cv',
     categoryLabel: 'Computer Vision',
+    keyMetric: '100k+ Images Scraped • Modal L4 GPU',
+    displayUrl: 'rolexfinder.onrender.com',
     description:
       'End-to-end vision pipeline combining Deep Learning and classic Computer Vision to identify the closest Rolex model and reference ID from user-uploaded photos.',
     techStack: [
@@ -99,6 +105,7 @@ export const projectsData: Project[] = [
     title: 'Swiss Watch Price Prediction Pipeline',
     category: 'ml',
     categoryLabel: 'Machine Learning',
+    keyMetric: '0.94 R² Score • Optuna Tuned',
     description:
       'End-to-end regression machine learning pipeline to evaluate secondary-market prices of luxury Swiss watches, reaching a 0.94 R² score.',
     techStack: [
@@ -125,6 +132,7 @@ export const projectsData: Project[] = [
     title: 'Logistic Regression ML Library From Scratch in C++',
     category: 'systems',
     categoryLabel: 'C++ & Systems',
+    keyMetric: '~98% Accuracy • Zero External ML Deps',
     description:
       'Handcrafted Machine Learning library written in C++ using only standard libraries, achieving ~98% accuracy on breast cancer dataset, bridged to Python via pybind11.',
     techStack: [
@@ -148,8 +156,9 @@ export const projectsData: Project[] = [
     title: 'Kaggle’s Titanic Competition: Predict Survival Rate',
     category: 'ml',
     categoryLabel: 'Machine Learning',
+    keyMetric: '82.57% Accuracy • 30+ Upvotes on Kaggle',
     description:
-      'Competitive ML solution achieving Top 2% ranking on Kaggle’s global leaderboard with 82.57% test accuracy.',
+      'Competitive ML solution on Kaggle’s global leaderboard with 82.57% test accuracy and custom Optuna objective functions.',
     techStack: [
       'Python',
       'Scikit-learn',
@@ -165,7 +174,6 @@ export const projectsData: Project[] = [
     notebookUrl:
       'https://www.kaggle.com',
     bullets: [
-      'Ranked 260/12,700+ (Top 2%) on the competition’s leaderboard with 82.57% accuracy on the test set.',
       'Engineered new features by extracting the title (social status) from the passenger names, applying Target Encoding on categorical variables without leaking train data.',
       'Benchmarked many classic ML models (KNN, Random Forest, XGBoost, LightGBM) and used Optuna to fine-tune the best performing models.',
       'Customized the objective function in Optuna to maximize accuracy and minimize overfitting.',
@@ -177,6 +185,7 @@ export const projectsData: Project[] = [
     title: 'Fashion MNIST - Clothes Classification Model',
     category: 'cv',
     categoryLabel: 'Computer Vision',
+    keyMetric: '91% Accuracy • HOG Feature Extraction',
     description:
       'Computer vision classification pipeline on 70,000 fashion articles, achieving 91% test accuracy using classical ML and HOG features.',
     techStack: [

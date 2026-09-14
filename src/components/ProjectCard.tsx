@@ -9,17 +9,37 @@ interface ProjectCardProps {
 export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
   return (
     <article className="project-card">
+      {project.displayUrl && (
+        <div className="project-preview-bar">
+          <div className="preview-window-dots">
+            <span className="window-dot"></span>
+            <span className="window-dot"></span>
+            <span className="window-dot"></span>
+          </div>
+          <div className="preview-url-box">
+            https://{project.displayUrl}
+          </div>
+          <span className="preview-live-badge">Live System</span>
+        </div>
+      )}
+
       <div className="project-card-header">
         <div className="project-tag-row">
-          <span className="project-badge">{project.categoryLabel}</span>
+          <div className="badge-group">
+            <span className="project-badge">{project.categoryLabel}</span>
+            {project.keyMetric && (
+              <span className="metric-badge">{project.keyMetric}</span>
+            )}
+          </div>
+
           <div className="project-links">
             {project.liveUrl && (
               <a
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="project-link-btn"
-                title="Live Website"
+                className="project-link-btn primary-live-btn"
+                title="Open Live Website"
               >
                 <span>Live Demo</span>
                 <ExternalLinkIcon size={12} />
@@ -31,7 +51,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="project-link-btn"
-                title="Integration Guide"
+                title="Club Guide"
               >
                 <span>Guide</span>
                 <ExternalLinkIcon size={12} />

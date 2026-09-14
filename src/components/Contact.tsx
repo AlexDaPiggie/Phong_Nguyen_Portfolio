@@ -40,7 +40,7 @@ export const Contact: React.FC = () => {
           <div className="contact-main">
             <h3 className="contact-heading">Let's connect</h3>
             <p className="contact-subtext">
-              Actively seeking software and AI/ML internship opportunities in the San Francisco Bay Area or remote.
+              {profileData.availability}
             </p>
 
             <div className="contact-info-list">

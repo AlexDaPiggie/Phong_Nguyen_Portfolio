@@ -13,6 +13,8 @@ export const Hero: React.FC = () => {
     <header className="hero" id="hero">
       <div className="container hero-container">
         <div className="hero-content">
+          <div className="target-role-badge">{profileData.targetRole}</div>
+
           <h1 className="hero-title">
             Hi, I'm <span className="highlight-text">{profileData.name}</span>
           </h1>
@@ -34,6 +36,15 @@ export const Hero: React.FC = () => {
               <PhoneIcon className="icon-muted" size={15} />{' '}
               <a href={`tel:${profileData.phone}`}>{profileData.phone}</a>
             </span>
+          </div>
+
+          <div className="hero-stats-row">
+            {profileData.stats.map((stat, idx) => (
+              <div className="stat-pill-card" key={idx}>
+                <span className="stat-number">{stat.value}</span>
+                <span className="stat-label">{stat.label}</span>
+              </div>
+            ))}
           </div>
 
           <div className="hero-actions">
