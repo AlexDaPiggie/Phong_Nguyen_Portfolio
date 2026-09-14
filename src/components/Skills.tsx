@@ -1,7 +1,21 @@
 import React from 'react';
 import { skillsData } from '../data/skills';
+import { CodeIcon, CpuIcon, ServerIcon } from './Icons';
 
 export const Skills: React.FC = () => {
+  const renderCategoryIcon = (type: string) => {
+    switch (type) {
+      case 'code':
+        return <CodeIcon size={18} className="icon-dark" />;
+      case 'cpu':
+        return <CpuIcon size={18} className="icon-dark" />;
+      case 'server':
+        return <ServerIcon size={18} className="icon-dark" />;
+      default:
+        return <CodeIcon size={18} className="icon-dark" />;
+    }
+  };
+
   return (
     <section className="section section-alt" id="skills">
       <div className="container">
@@ -17,7 +31,9 @@ export const Skills: React.FC = () => {
           {skillsData.map((cat, idx) => (
             <div className="skill-category-card" key={idx}>
               <div className="skill-category-header">
-                <span className="category-icon">{cat.icon}</span>
+                <span className="category-icon-wrapper">
+                  {renderCategoryIcon(cat.icon)}
+                </span>
                 <h3 className="category-title">{cat.title}</h3>
               </div>
               <div className="skill-chips">

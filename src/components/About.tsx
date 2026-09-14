@@ -1,5 +1,6 @@
 import React from 'react';
 import { profileData } from '../data/profile';
+import { CodeIcon, CpuIcon, ServerIcon } from './Icons';
 
 export const About: React.FC = () => {
   return (
@@ -15,7 +16,9 @@ export const About: React.FC = () => {
 
         <div className="about-grid">
           <div className="about-card">
-            <div className="about-card-icon">⚡</div>
+            <div className="about-card-icon">
+              <ServerIcon size={20} className="icon-dark" />
+            </div>
             <h3 className="about-card-title">Production AI & RAG</h3>
             <p className="about-card-text">
               Hands-on experience developing full-stack AI web applications, RAG pipelines,
@@ -24,7 +27,9 @@ export const About: React.FC = () => {
           </div>
 
           <div className="about-card">
-            <div className="about-card-icon">🎯</div>
+            <div className="about-card-icon">
+              <CpuIcon size={20} className="icon-dark" />
+            </div>
             <h3 className="about-card-title">Machine Learning & Vision</h3>
             <p className="about-card-text">
               Proven results in deep learning and classical ML: Top 2% in Kaggle’s Titanic competition,
@@ -33,7 +38,9 @@ export const About: React.FC = () => {
           </div>
 
           <div className="about-card">
-            <div className="about-card-icon">🛠️</div>
+            <div className="about-card-icon">
+              <CodeIcon size={20} className="icon-dark" />
+            </div>
             <h3 className="about-card-title">Systems & First Principles</h3>
             <p className="about-card-text">
               Built machine learning libraries from scratch in pure C++ using standard math libraries,

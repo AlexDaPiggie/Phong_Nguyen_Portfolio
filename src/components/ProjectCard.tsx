@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Project } from '../types';
+import { ExternalLinkIcon, GitHubIcon } from './Icons';
 
 interface ProjectCardProps {
   project: Project;
@@ -17,10 +18,11 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="project-link-btn primary-link"
+                className="project-link-btn"
                 title="Live Website"
               >
-                Live Demo ↗
+                <span>Live Demo</span>
+                <ExternalLinkIcon size={12} />
               </a>
             )}
             {project.guideUrl && (
@@ -31,7 +33,8 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
                 className="project-link-btn"
                 title="Integration Guide"
               >
-                Guide ↗
+                <span>Guide</span>
+                <ExternalLinkIcon size={12} />
               </a>
             )}
             {project.githubUrl && (
@@ -42,7 +45,8 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
                 className="project-link-btn"
                 title="Source Code on GitHub"
               >
-                GitHub ↗
+                <GitHubIcon size={13} />
+                <span>GitHub</span>
               </a>
             )}
             {project.notebookUrl && (
@@ -53,7 +57,8 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
                 className="project-link-btn"
                 title="Kaggle Notebook"
               >
-                Kaggle ↗
+                <span>Kaggle</span>
+                <ExternalLinkIcon size={12} />
               </a>
             )}
           </div>

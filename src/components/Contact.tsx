@@ -1,5 +1,16 @@
 import React, { useState } from 'react';
 import { profileData } from '../data/profile';
+import {
+  EmailIcon,
+  PhoneIcon,
+  LocationIcon,
+  DownloadIcon,
+  LinkedInIcon,
+  GitHubIcon,
+  CopyIcon,
+  CheckIcon,
+  ExternalLinkIcon,
+} from './Icons';
 
 export const Contact: React.FC = () => {
   const [copied, setCopied] = useState(false);
@@ -29,25 +40,37 @@ export const Contact: React.FC = () => {
           <div className="contact-main">
             <h3 className="contact-heading">Let's connect</h3>
             <p className="contact-subtext">
-              I am actively seeking software and AI/ML internship opportunities in the San Francisco Bay Area or remote.
+              Actively seeking software and AI/ML internship opportunities in the San Francisco Bay Area or remote.
             </p>
 
             <div className="contact-info-list">
               <div className="contact-info-item">
-                <span className="info-icon">✉️</span>
+                <span className="info-icon-wrapper">
+                  <EmailIcon size={16} className="icon-dark" />
+                </span>
                 <div>
                   <div className="info-label">Email</div>
                   <a href={`mailto:${profileData.email}`} className="info-value">
                     {profileData.email}
                   </a>
                 </div>
-                <button className="copy-btn" onClick={copyEmail}>
-                  {copied ? 'Copied! ✓' : 'Copy'}
+                <button className="copy-btn" onClick={copyEmail} title="Copy email to clipboard">
+                  {copied ? (
+                    <>
+                      <CheckIcon size={13} /> Copied
+                    </>
+                  ) : (
+                    <>
+                      <CopyIcon size={13} /> Copy
+                    </>
+                  )}
                 </button>
               </div>
 
               <div className="contact-info-item">
-                <span className="info-icon">📞</span>
+                <span className="info-icon-wrapper">
+                  <PhoneIcon size={16} className="icon-dark" />
+                </span>
                 <div>
                   <div className="info-label">Phone</div>
                   <a href={`tel:${profileData.phone}`} className="info-value">
@@ -57,7 +80,9 @@ export const Contact: React.FC = () => {
               </div>
 
               <div className="contact-info-item">
-                <span className="info-icon">📍</span>
+                <span className="info-icon-wrapper">
+                  <LocationIcon size={16} className="icon-dark" />
+                </span>
                 <div>
                   <div className="info-label">Location</div>
                   <span className="info-value">{profileData.location}</span>
@@ -70,14 +95,16 @@ export const Contact: React.FC = () => {
             <a
               href="/CV_PhongNguyen.pdf"
               download="CV_PhongNguyen.pdf"
-              className="action-card resume-action-card"
+              className="action-card"
             >
-              <div className="action-card-icon">📄</div>
+              <div className="action-card-icon">
+                <DownloadIcon size={20} className="icon-dark" />
+              </div>
               <div className="action-card-text">
                 <strong>Download Official Resume</strong>
                 <span>PDF format (CV_PhongNguyen.pdf)</span>
               </div>
-              <span className="action-arrow">↓</span>
+              <DownloadIcon size={16} className="action-arrow" />
             </a>
 
             <a
@@ -86,12 +113,14 @@ export const Contact: React.FC = () => {
               rel="noopener noreferrer"
               className="action-card"
             >
-              <div className="action-card-icon">💼</div>
+              <div className="action-card-icon">
+                <LinkedInIcon size={20} className="icon-dark" />
+              </div>
               <div className="action-card-text">
                 <strong>Connect on LinkedIn</strong>
                 <span>View professional network</span>
               </div>
-              <span className="action-arrow">↗</span>
+              <ExternalLinkIcon size={15} className="action-arrow" />
             </a>
 
             <a
@@ -100,12 +129,14 @@ export const Contact: React.FC = () => {
               rel="noopener noreferrer"
               className="action-card"
             >
-              <div className="action-card-icon">💻</div>
+              <div className="action-card-icon">
+                <GitHubIcon size={20} className="icon-dark" />
+              </div>
               <div className="action-card-text">
                 <strong>Explore GitHub Repositories</strong>
                 <span>github.com/AlexDaPiggie</span>
               </div>
-              <span className="action-arrow">↗</span>
+              <ExternalLinkIcon size={15} className="action-arrow" />
             </a>
           </div>
         </div>

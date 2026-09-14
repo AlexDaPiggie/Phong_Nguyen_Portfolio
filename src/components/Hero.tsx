@@ -1,16 +1,18 @@
 import React from 'react';
 import { profileData } from '../data/profile';
+import {
+  LocationIcon,
+  EmailIcon,
+  PhoneIcon,
+  GitHubIcon,
+  LinkedInIcon,
+} from './Icons';
 
 export const Hero: React.FC = () => {
   return (
     <header className="hero" id="hero">
       <div className="container hero-container">
         <div className="hero-content">
-          <div className="hero-badge">
-            <span className="status-dot"></span>
-            Open to Software & AI/ML Internships
-          </div>
-
           <h1 className="hero-title">
             Hi, I'm <span className="highlight-text">{profileData.name}</span>
           </h1>
@@ -22,14 +24,14 @@ export const Hero: React.FC = () => {
 
           <div className="hero-meta">
             <span className="meta-item">
-              <span className="meta-icon">📍</span> {profileData.location}
+              <LocationIcon className="icon-muted" size={15} /> {profileData.location}
             </span>
             <span className="meta-item">
-              <span className="meta-icon">✉️</span>{' '}
+              <EmailIcon className="icon-muted" size={15} />{' '}
               <a href={`mailto:${profileData.email}`}>{profileData.email}</a>
             </span>
             <span className="meta-item">
-              <span className="meta-icon">📞</span>{' '}
+              <PhoneIcon className="icon-muted" size={15} />{' '}
               <a href={`tel:${profileData.phone}`}>{profileData.phone}</a>
             </span>
           </div>
@@ -44,7 +46,8 @@ export const Hero: React.FC = () => {
               rel="noopener noreferrer"
               className="btn btn-outline"
             >
-              GitHub ↗
+              <GitHubIcon size={15} />
+              GitHub
             </a>
             <a
               href={profileData.linkedin}
@@ -52,7 +55,8 @@ export const Hero: React.FC = () => {
               rel="noopener noreferrer"
               className="btn btn-outline"
             >
-              LinkedIn ↗
+              <LinkedInIcon size={15} />
+              LinkedIn
             </a>
           </div>
         </div>

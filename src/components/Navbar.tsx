@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { DownloadIcon } from './Icons';
 
 export const Navbar: React.FC = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -15,7 +16,7 @@ export const Navbar: React.FC = () => {
     <nav className="navbar" id="navbar">
       <div className="container nav-container">
         <a href="#hero" className="nav-logo" onClick={closeMenu}>
-          Phong<span>.dev</span>
+          Phong Nguyen
         </a>
 
         <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
@@ -52,7 +53,8 @@ export const Navbar: React.FC = () => {
             download="CV_PhongNguyen.pdf"
             className="btn btn-sm btn-primary"
           >
-            Download CV
+            <DownloadIcon size={14} />
+            Resume
           </a>
           <button
             className="mobile-toggle"
