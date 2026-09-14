@@ -21,8 +21,7 @@ export const About: React.FC = () => {
             </div>
             <h3 className="about-card-title">Production AI & RAG</h3>
             <p className="about-card-text">
-              Hands-on experience developing full-stack AI web applications, RAG pipelines,
-              and low-latency assistants with hybrid search (vector + BM25) and reciprocal rank fusion.
+              Building full-stack AI apps and fast RAG pipelines with hybrid search.
             </p>
           </div>
 
@@ -32,8 +31,7 @@ export const About: React.FC = () => {
             </div>
             <h3 className="about-card-title">Machine Learning & Vision</h3>
             <p className="about-card-text">
-              Proven results in deep learning and classical ML: Top 2% in Kaggle’s Titanic competition,
-              fine-tuning EfficientNet & CLIP on Modal GPU serverless, and 0.94 R² price prediction.
+              Training and fine-tuning computer vision and deep learning models on cloud GPUs.
             </p>
           </div>
 
@@ -43,8 +41,7 @@ export const About: React.FC = () => {
             </div>
             <h3 className="about-card-title">Systems & First Principles</h3>
             <p className="about-card-text">
-              Built machine learning libraries from scratch in pure C++ using standard math libraries,
-              bridged to Python with pybind11 for hyperparameter optimization.
+              Implementing ML algorithms from scratch in C++ with pybind11 Python bindings.
             </p>
           </div>
         </div>
