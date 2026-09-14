@@ -1,0 +1,202 @@
+import type { Project } from '../types';
+
+export const projectsData: Project[] = [
+  {
+    id: 'deanza-chatbot',
+    title: 'De Anza College AI Assistant Chatbot',
+    category: 'rag',
+    categoryLabel: 'RAG & GenAI',
+    description:
+      'Full-stack RAG assistant built to answer students’ questions about De Anza College academics, courses registration, financial aid, and transfer agreements.',
+    techStack: [
+      'FastAPI',
+      'Python',
+      'RAG',
+      'ChromaDB',
+      'BM25',
+      'OpenRouter',
+      'PostgreSQL',
+      'SSE',
+    ],
+    liveUrl: 'https://dachatbot.com',
+    guideUrl: 'https://deanzaguide.vercel.app',
+    githubUrl: 'https://github.com/AlexDaPiggie/DeAnza_Chatbot_Documentation',
+    bullets: [
+      'Built RAG AI Chatbot to answer students’ questions about school’s information (e.g. courses registration, financial aid, transfer agreements, …).',
+      'Optimized RAG pipeline by combining ChromaDB semantic vector search and BM25 keyword search using Reciprocal Rank Fusion.',
+      'Built automated pipeline using BeautifulSoup to scrape data from De Anza College’s catalog and website every quarter.',
+      'Wrote functions to benchmark 12 AI models on estimated cost, latency and output quality (.md) over a set of 150 students’ questions.',
+      'Used LLM-as-judge technique during benchmarking to evaluate models’ hallucination and accuracy.',
+      'Built a sequence of fallback models to switch between in case the primary one is unavailable, guaranteeing the chatbot always works with stable performance.',
+      'Integrated the model into a De Anza’s club’s website for new incoming students.',
+    ],
+  },
+  {
+    id: 'linkedin-genai',
+    title: 'LinkedIn Job Description Generative AI',
+    category: 'rag',
+    categoryLabel: 'RAG & GenAI',
+    description:
+      'Production GenAI web app to generate structured, LinkedIn-ready job descriptions from brief user prompts or uploaded documents.',
+    techStack: [
+      'Python',
+      'FastAPI',
+      'Supabase',
+      'Stripe API',
+      'OpenRouter',
+      'Pydantic',
+      'Render',
+    ],
+    liveUrl: 'https://www.linkedingenai.com',
+    githubUrl:
+      'https://github.com/AlexDaPiggie/LinkedIn_Job_Description_Generator_Documentation',
+    bullets: [
+      'Created a GenAI web-app to generate LinkedIn job description from user’s input.',
+      'Built a strict Pydantic schema for the output to guarantee reliable formatting and minimal hallucinations.',
+      'If the user uploads file, the web-app uses an AI model to parse and fill in the input automatically.',
+      'Implemented “refine” feature for users to edit the latest generated draft as much as they want.',
+      'Made the output schema update automatically from the latest generated draft, allowing users to “refine” the draft iteratively without having data conflicts with their initial answers.',
+      'Wrote functions to benchmark 22 AI models on latency, JSON schema pass rate, estimated cost and output quality (.md) over 6 samples of users’ prompts.',
+      'Used LLM-as-judge technique during benchmarking to evaluate models’ hallucination, LinkedIn readiness, clarity, tone, refine & generate quality.',
+      'Integrated Supabase email authentication, users’ credits tracking, and Stripe credit payment to the web-app.',
+    ],
+  },
+  {
+    id: 'rolex-finder',
+    title: 'Rolex Finder Computer Vision Pipeline',
+    category: 'cv',
+    categoryLabel: 'Computer Vision',
+    description:
+      'End-to-end vision pipeline combining Deep Learning and classic Computer Vision to identify the closest Rolex model and reference ID from user-uploaded photos.',
+    techStack: [
+      'Python',
+      'PyTorch',
+      'OpenCV',
+      'FastAPI',
+      'CLIP (ViT-B/16)',
+      'Grounding DINO',
+      'Modal (Serverless GPU)',
+      'Basic Docker',
+    ],
+    liveUrl: 'https://rolexfinder.onrender.com',
+    githubUrl:
+      'https://github.com/AlexDaPiggie/Rolex_Finder_ComputerVision_Pipeline',
+    bullets: [
+      'Built a pipeline combining Deep Learning & classic Computer Vision to identify the closest Rolex model & reference Id from the uploaded image.',
+      'Wrote a scraper to scrape over 100 thousand watch images of 15 Rolex models from an online watch store.',
+      'Filtered the low-quality images & applied Perceptual Hashing to detect duplicate/near-duplicate photos to prevent data leakage.',
+      'Used Grounding Dino model for zero-shot object detection to detect the watch in the image.',
+      'Combined Canny Edge Detection with PCA to detect the bracelet angle and rotate the watch so that it’s aligned vertically (12 o’clock facing up).',
+      'Trained & fine-tuned EfficientNet-B0 using AdamW and domain augmentations to handle the glare and tilt of the real-world images.',
+      'Tracked loss with Cross-Entropy and saved checkpoints with the best validation accuracy to avoid overfitting.',
+      'Built a catalog of descriptions for specific groups of Rolex watch’s variant, pointing out the unique features in the design of it (e.g. shape, materials, text, design, bracelet…).',
+      'Combined CNN model EfficientNet-B0 with zero-shot model OpenAI CLIP (ViT-B/16) to compare the cropped watch faces with the descriptions catalog, choosing the closest Rolex watch variants to the image.',
+      'Hosted FastAPI backend on Modal serverless L4 GPU.',
+    ],
+  },
+  {
+    id: 'watch-price-prediction',
+    title: 'Swiss Watch Price Prediction Pipeline',
+    category: 'ml',
+    categoryLabel: 'Machine Learning',
+    description:
+      'End-to-end regression machine learning pipeline to evaluate secondary-market prices of luxury Swiss watches, reaching a 0.94 R² score.',
+    techStack: [
+      'Python',
+      'Scikit-learn',
+      'Optuna',
+      'Pandas',
+      'NumPy',
+      'Matplotlib',
+      'Seaborn',
+    ],
+    githubUrl:
+      'https://github.com/AlexDaPiggie/Watch_Price_Prediction_Pipeline',
+    bullets: [
+      'Built an end-to-end regression pipeline to evaluate the secondary-market prices of Swiss watches, achieving a 0.94 R² score on log-transformed prices.',
+      'Engineered & selected new features by using Regex to extract signals from watches’ specifications, TF-IDF to flag the important keywords, and Ordinal Encoding highlights how condition & rarity affect the prices.',
+      'Handled the skewed price distribution between entry-level and luxury watches by using different log-scale metrics (R², RMSE, MAE).',
+      'Benchmarked many ML models (Linear Regression, Logistic Regression, Random Forest, XGBoost, Extra Trees, Gradient Boosting…).',
+      'Used Optuna to fine-tune the best model: Extra Trees Regressor.',
+    ],
+  },
+  {
+    id: 'logistic-regression-cpp',
+    title: 'Logistic Regression ML Library From Scratch in C++',
+    category: 'systems',
+    categoryLabel: 'C++ & Systems',
+    description:
+      'Handcrafted Machine Learning library written in C++ using only standard libraries, achieving ~98% accuracy on breast cancer dataset, bridged to Python via pybind11.',
+    techStack: [
+      'C++',
+      'Python',
+      'pybind11',
+      'Linear Algebra',
+      'Gradient Descent',
+    ],
+    githubUrl:
+      'https://github.com/AlexDaPiggie/Logistic_Regression_From_Scratch',
+    bullets: [
+      'Built Logistic Regression ML library in C++ using only cmath & vector libraries, achieving ~98% test accuracy on Scikit-learn breast cancer dataset.',
+      'Prototyped and verified the mathematical operations logic in Python first before implementing in C++.',
+      'Implemented the matrix math, sigmoid activation, binary cross-entropy loss, and gradient descent manually.',
+      'Bridged C++ and Python using pybind11 and other setup tools, allowing the C++ library to be imported and used in Python (functional training and fine-tune hyperparameters).',
+    ],
+  },
+  {
+    id: 'titanic-kaggle',
+    title: 'Kaggle’s Titanic Competition: Predict Survival Rate',
+    category: 'ml',
+    categoryLabel: 'Machine Learning',
+    description:
+      'Competitive ML solution achieving Top 2% ranking on Kaggle’s global leaderboard with 82.57% test accuracy.',
+    techStack: [
+      'Python',
+      'Scikit-learn',
+      'Optuna',
+      'SciPy',
+      'NumPy',
+      'Pandas',
+      'Matplotlib',
+      'Seaborn',
+    ],
+    githubUrl:
+      'https://github.com/AlexDaPiggie/Titanic_Survival_Prediction',
+    notebookUrl:
+      'https://www.kaggle.com',
+    bullets: [
+      'Ranked 260/12,700+ (Top 2%) on the competition’s leaderboard with 82.57% accuracy on the test set.',
+      'Engineered new features by extracting the title (social status) from the passenger names, applying Target Encoding on categorical variables without leaking train data.',
+      'Benchmarked many classic ML models (KNN, Random Forest, XGBoost, LightGBM) and used Optuna to fine-tune the best performing models.',
+      'Customized the objective function in Optuna to maximize accuracy and minimize overfitting.',
+      'Wrote a walkthrough Jupyter Notebook on Kaggle, receiving 30 Upvotes and 600+ views.',
+    ],
+  },
+  {
+    id: 'fashion-mnist',
+    title: 'Fashion MNIST - Clothes Classification Model',
+    category: 'cv',
+    categoryLabel: 'Computer Vision',
+    description:
+      'Computer vision classification pipeline on 70,000 fashion articles, achieving 91% test accuracy using classical ML and HOG features.',
+    techStack: [
+      'Python',
+      'Scikit-learn',
+      'Optuna',
+      'SciPy',
+      'NumPy',
+      'Pandas',
+      'Matplotlib',
+    ],
+    githubUrl:
+      'https://github.com/AlexDaPiggie/Clothes_Classification_Model',
+    bullets: [
+      'Built an image classifying pipeline on the Fashion MNIST dataset, achieving 91% accuracy on test set using only Machine Learning models.',
+      'Extracted shape and edge contours of the clothing images using Histogram of Oriented Gradients (HOG).',
+      'Reduced the dimensions and noises of the images by combining PCA with Variance Thresholding.',
+      'Improved the generalization of the pipeline by applying Data Augmentation: centering the pixels and rotating the images.',
+      'Benchmarked many classifier models (Logistic Regression, Random Forest, XGBoost/Gradient Boosting, SVM).',
+      'Used Optuna to fine-tune hyperparameters of the best model: Support Vector Machines (SVM with RBF kernel).',
+    ],
+  },
+];
