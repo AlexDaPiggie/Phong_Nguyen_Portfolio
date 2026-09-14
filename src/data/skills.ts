@@ -4,7 +4,7 @@ export const skillsData: SkillCategory[] = [
   {
     title: 'Programming Languages',
     icon: 'code',
-    skills: ['Python', 'C++', 'SQL', 'JavaScript', 'HTML / CSS'],
+    skills: ['Python', 'C++', 'SQL'],
   },
   {
     title: 'AI & Machine Learning',
@@ -39,7 +39,6 @@ export const skillsData: SkillCategory[] = [
       'Git',
       'Google Cloud',
       'Basic Docker',
-      'Linux',
     ],
   },
 ];
