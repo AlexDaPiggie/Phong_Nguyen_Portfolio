@@ -10,7 +10,7 @@
     #f5efe2 70%,
     #f0e7d5 100%
   );
-  --bg-alt: rgba(245, 239, 226, 0.45);
+  --bg-alt: #f7f2e8;
   --card-bg: #ffffff;
   --card-bg-subtle: #faf8f5;
 
@@ -377,8 +377,8 @@ button {
 
 .section-alt {
   background: var(--bg-alt);
-  border-top: 1px solid var(--border-subtle);
-  border-bottom: 1px solid var(--border-subtle);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
 .section-header {

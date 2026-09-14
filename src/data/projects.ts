@@ -9,7 +9,7 @@ export const projectsData: Project[] = [
     keyMetric: '12 Models Benchmarked • Sub-second Latency',
     displayUrl: 'dachatbot.com',
     description:
-      'Full-stack RAG assistant built to answer students’ questions about De Anza College academics, courses registration, financial aid, and transfer agreements.',
+      'Full-stack RAG assistant answering student queries on course registration, financial aid, and transfer agreements with sub-second response times.',
     techStack: [
       'FastAPI',
       'Python',
@@ -24,13 +24,10 @@ export const projectsData: Project[] = [
     guideUrl: 'https://deanzaguide.vercel.app',
     githubUrl: 'https://github.com/AlexDaPiggie/DeAnza_Chatbot_Documentation',
     bullets: [
-      'Built RAG AI Chatbot to answer students’ questions about school’s information (e.g. courses registration, financial aid, transfer agreements, …).',
-      'Optimized RAG pipeline by combining ChromaDB semantic vector search and BM25 keyword search using Reciprocal Rank Fusion.',
-      'Built automated pipeline using BeautifulSoup to scrape data from De Anza College’s catalog and website every quarter.',
-      'Wrote functions to benchmark 12 AI models on estimated cost, latency and output quality (.md) over a set of 150 students’ questions.',
-      'Used LLM-as-judge technique during benchmarking to evaluate models’ hallucination and accuracy.',
-      'Built a sequence of fallback models to switch between in case the primary one is unavailable, guaranteeing the chatbot always works with stable performance.',
-      'Integrated the model into a De Anza’s club’s website for new incoming students.',
+      'Built hybrid RAG pipeline combining ChromaDB vector search and BM25 keywords via Reciprocal Rank Fusion.',
+      'Automated quarterly data scraping pipeline with BeautifulSoup to ingest catalog and website updates.',
+      'Benchmarked 12 LLMs on latency, cost, and response quality across 150 student questions using LLM-as-a-judge.',
+      'Designed automatic model fallback chains to ensure uninterrupted 24/7 assistant availability.',
     ],
   },
   {
@@ -41,7 +38,7 @@ export const projectsData: Project[] = [
     keyMetric: '22 Models Benchmarked • Pydantic Zero-Hallucination',
     displayUrl: 'linkedingenai.com',
     description:
-      'Production GenAI web app to generate structured, LinkedIn-ready job descriptions from brief user prompts or uploaded documents.',
+      'Production GenAI web app converting brief prompts and uploaded files into structured, LinkedIn-ready job descriptions.',
     techStack: [
       'Python',
       'FastAPI',
@@ -55,14 +52,10 @@ export const projectsData: Project[] = [
     githubUrl:
       'https://github.com/AlexDaPiggie/LinkedIn_Job_Description_Generator_Documentation',
     bullets: [
-      'Created a GenAI web-app to generate LinkedIn job description from user’s input.',
-      'Built a strict Pydantic schema for the output to guarantee reliable formatting and minimal hallucinations.',
-      'If the user uploads file, the web-app uses an AI model to parse and fill in the input automatically.',
-      'Implemented “refine” feature for users to edit the latest generated draft as much as they want.',
-      'Made the output schema update automatically from the latest generated draft, allowing users to “refine” the draft iteratively without having data conflicts with their initial answers.',
-      'Wrote functions to benchmark 22 AI models on latency, JSON schema pass rate, estimated cost and output quality (.md) over 6 samples of users’ prompts.',
-      'Used LLM-as-judge technique during benchmarking to evaluate models’ hallucination, LinkedIn readiness, clarity, tone, refine & generate quality.',
-      'Integrated Supabase email authentication, users’ credits tracking, and Stripe credit payment to the web-app.',
+      'Enforced strict Pydantic output schemas to eliminate structural formatting errors and hallucinations.',
+      'Implemented iterative refine system allowing users to continuously polish generated drafts without data conflicts.',
+      'Benchmarked 22 AI models on latency, JSON pass rate, and generation quality using LLM-as-a-judge.',
+      'Integrated Supabase authentication, credit quotas tracking, and Stripe payments.',
     ],
   },
   {
@@ -73,7 +66,7 @@ export const projectsData: Project[] = [
     keyMetric: '100k+ Images Scraped • Modal L4 GPU',
     displayUrl: 'rolexfinder.onrender.com',
     description:
-      'End-to-end vision pipeline combining Deep Learning and classic Computer Vision to identify the closest Rolex model and reference ID from user-uploaded photos.',
+      'End-to-end computer vision pipeline identifying Rolex models and reference IDs from user photos using deep learning and zero-shot matching.',
     techStack: [
       'Python',
       'PyTorch',
@@ -88,16 +81,11 @@ export const projectsData: Project[] = [
     githubUrl:
       'https://github.com/AlexDaPiggie/Rolex_Finder_ComputerVision_Pipeline',
     bullets: [
-      'Built a pipeline combining Deep Learning & classic Computer Vision to identify the closest Rolex model & reference Id from the uploaded image.',
-      'Wrote a scraper to scrape over 100 thousand watch images of 15 Rolex models from an online watch store.',
-      'Filtered the low-quality images & applied Perceptual Hashing to detect duplicate/near-duplicate photos to prevent data leakage.',
-      'Used Grounding Dino model for zero-shot object detection to detect the watch in the image.',
-      'Combined Canny Edge Detection with PCA to detect the bracelet angle and rotate the watch so that it’s aligned vertically (12 o’clock facing up).',
-      'Trained & fine-tuned EfficientNet-B0 using AdamW and domain augmentations to handle the glare and tilt of the real-world images.',
-      'Tracked loss with Cross-Entropy and saved checkpoints with the best validation accuracy to avoid overfitting.',
-      'Built a catalog of descriptions for specific groups of Rolex watch’s variant, pointing out the unique features in the design of it (e.g. shape, materials, text, design, bracelet…).',
-      'Combined CNN model EfficientNet-B0 with zero-shot model OpenAI CLIP (ViT-B/16) to compare the cropped watch faces with the descriptions catalog, choosing the closest Rolex watch variants to the image.',
-      'Hosted FastAPI backend on Modal serverless L4 GPU.',
+      'Scraped 100k+ watch images across 15 models; filtered near-duplicates with Perceptual Hashing.',
+      'Isolated watches using Grounding DINO zero-shot detection and corrected dial tilt via Canny Edge Detection and PCA.',
+      'Fine-tuned EfficientNet-B0 with AdamW and glare-handling augmentations to handle real-world lighting.',
+      'Combined EfficientNet with OpenAI CLIP (ViT-B/16) to match cropped dials against a curated design catalog.',
+      'Deployed production FastAPI backend serverless on Modal L4 GPU.',
     ],
   },
   {
@@ -120,11 +108,9 @@ export const projectsData: Project[] = [
     githubUrl:
       'https://github.com/AlexDaPiggie/Watch_Price_Prediction_Pipeline',
     bullets: [
-      'Built an end-to-end regression pipeline to evaluate secondary-market prices of Swiss watches on log-transformed prices.',
-      'Engineered & selected new features by using Regex to extract signals from watches’ specifications, TF-IDF to flag the important keywords, and Ordinal Encoding highlights how condition & rarity affect the prices.',
-      'Handled the skewed price distribution between entry-level and luxury watches by using different log-scale metrics (R², RMSE, MAE).',
-      'Benchmarked many ML models (Linear Regression, Logistic Regression, Random Forest, XGBoost, Extra Trees, Gradient Boosting…).',
-      'Used Optuna to fine-tune the best model: Extra Trees Regressor.',
+      'Extracted price signals from specifications using Regex, TF-IDF keywords, and Ordinal rarity encoding.',
+      'Handled price distribution skew between entry and luxury models using log-scale transformations.',
+      'Benchmarked Random Forest, XGBoost, and Gradient Boosting; fine-tuned Extra Trees with Optuna.',
     ],
   },
   {
@@ -134,7 +120,7 @@ export const projectsData: Project[] = [
     categoryLabel: 'C++ & Systems',
     keyMetric: '~98% Accuracy • Zero External ML Deps',
     description:
-      'Handcrafted Machine Learning library written in C++ using only standard libraries, achieving ~98% accuracy on breast cancer dataset, bridged to Python via pybind11.',
+      'Handcrafted ML library in C++ using only standard math libraries, achieving ~98% accuracy and bridged to Python via pybind11.',
     techStack: [
       'C++',
       'Python',
@@ -145,10 +131,9 @@ export const projectsData: Project[] = [
     githubUrl:
       'https://github.com/AlexDaPiggie/Logistic_Regression_From_Scratch',
     bullets: [
-      'Built Logistic Regression ML library in C++ using only cmath & vector libraries, achieving ~98% test accuracy on Scikit-learn breast cancer dataset.',
-      'Prototyped and verified the mathematical operations logic in Python first before implementing in C++.',
-      'Implemented the matrix math, sigmoid activation, binary cross-entropy loss, and gradient descent manually.',
-      'Bridged C++ and Python using pybind11 and other setup tools, allowing the C++ library to be imported and used in Python (functional training and fine-tune hyperparameters).',
+      'Implemented matrix operations, sigmoid activation, binary cross-entropy, and gradient descent in pure C++.',
+      'Achieved ~98% test accuracy on the breast cancer benchmark dataset.',
+      'Bridged C++ engine to Python with pybind11 for hyperparameter tuning and evaluation in Python.',
     ],
   },
   {
@@ -158,7 +143,7 @@ export const projectsData: Project[] = [
     categoryLabel: 'Machine Learning',
     keyMetric: '82.57% Accuracy • 30+ Upvotes on Kaggle',
     description:
-      'Competitive ML solution on Kaggle’s global leaderboard with 82.57% test accuracy and custom Optuna objective functions.',
+      'Competitive ML classification pipeline predicting passenger survival with 82.57% test accuracy and custom Optuna tuning.',
     techStack: [
       'Python',
       'Scikit-learn',
@@ -174,10 +159,9 @@ export const projectsData: Project[] = [
     notebookUrl:
       'https://www.kaggle.com',
     bullets: [
-      'Engineered new features by extracting the title (social status) from the passenger names, applying Target Encoding on categorical variables without leaking train data.',
-      'Benchmarked many classic ML models (KNN, Random Forest, XGBoost, LightGBM) and used Optuna to fine-tune the best performing models.',
-      'Customized the objective function in Optuna to maximize accuracy and minimize overfitting.',
-      'Wrote a walkthrough Jupyter Notebook on Kaggle, receiving 30 Upvotes and 600+ views.',
+      'Engineered passenger titles and socio-economic features with Target Encoding without data leakage.',
+      'Benchmarked KNN, Random Forest, XGBoost, and LightGBM; fine-tuned models using custom Optuna objectives.',
+      'Published comprehensive Kaggle walkthrough notebook earning 30+ upvotes and 600+ views.',
     ],
   },
   {
@@ -200,12 +184,9 @@ export const projectsData: Project[] = [
     githubUrl:
       'https://github.com/AlexDaPiggie/Clothes_Classification_Model',
     bullets: [
-      'Built an image classifying pipeline on the Fashion MNIST dataset, achieving 91% accuracy on test set using only Machine Learning models.',
-      'Extracted shape and edge contours of the clothing images using Histogram of Oriented Gradients (HOG).',
-      'Reduced the dimensions and noises of the images by combining PCA with Variance Thresholding.',
-      'Improved the generalization of the pipeline by applying Data Augmentation: centering the pixels and rotating the images.',
-      'Benchmarked many classifier models (Logistic Regression, Random Forest, XGBoost/Gradient Boosting, SVM).',
-      'Used Optuna to fine-tune hyperparameters of the best model: Support Vector Machines (SVM with RBF kernel).',
+      'Extracted clothing edge contours and shapes using Histogram of Oriented Gradients (HOG).',
+      'Reduced image dimensionality and noise combining PCA with Variance Thresholding.',
+      'Benchmarked multiple classifiers and tuned SVM (RBF kernel) with Optuna to achieve 91% accuracy.',
     ],
   },
 ];

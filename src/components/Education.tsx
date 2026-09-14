@@ -3,7 +3,7 @@ import { educationData } from '../data/education';
 
 export const Education: React.FC = () => {
   return (
-    <section className="section" id="education">
+    <section className="section section-alt" id="education">
       <div className="container">
         <div className="section-header">
           <span className="section-badge">Academics</span>

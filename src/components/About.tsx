@@ -4,7 +4,7 @@ import { CodeIcon, CpuIcon, ServerIcon } from './Icons';
 
 export const About: React.FC = () => {
   return (
-    <section className="section" id="about">
+    <section className="section section-alt" id="about">
       <div className="container">
         <div className="section-header">
           <span className="section-badge">Background</span>

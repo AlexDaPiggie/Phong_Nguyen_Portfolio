@@ -26,7 +26,7 @@ export const Contact: React.FC = () => {
   };
 
   return (
-    <section className="section" id="contact">
+    <section className="section section-alt" id="contact">
       <div className="container">
         <div className="section-header">
           <span className="section-badge">Get In Touch</span>
