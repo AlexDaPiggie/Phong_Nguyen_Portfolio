@@ -12,8 +12,8 @@ export const profileData: ProfileInfo = {
   github: 'https://github.com/AlexDaPiggie',
   linkedin: 'https://www.linkedin.com/in/hoai-phong-nguyen-9367a4384/',
   summaryBullets: [
-    'Hands-on experience with developing AI-powered web apps, chatbots, RAG pipelines, and production-level Machine Learning models.',
-    'Experienced with Python, C++, FastAPI, PyTorch, Scikit-learn, and vector search.',
-    'Computer Science undergraduate at De Anza College with a 4.0/4.0 GPA.',
+    'Building AI web apps, RAG pipelines, and production machine learning models.',
+    'Proficient in Python, C++, FastAPI, PyTorch, Scikit-learn, and vector search.',
+    'Computer Science student at De Anza College with a 4.0 GPA.',
   ],
 };

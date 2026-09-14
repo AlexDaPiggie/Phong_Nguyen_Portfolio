@@ -105,9 +105,9 @@ export const projectsData: Project[] = [
     title: 'Swiss Watch Price Prediction Pipeline',
     category: 'ml',
     categoryLabel: 'Machine Learning',
-    keyMetric: '0.94 R² Score • Optuna Tuned',
+    keyMetric: 'Feature Engineering • Optuna Tuned',
     description:
-      'End-to-end regression machine learning pipeline to evaluate secondary-market prices of luxury Swiss watches, reaching a 0.94 R² score.',
+      'End-to-end regression machine learning pipeline to evaluate secondary-market prices of luxury Swiss watches using Extra Trees and Optuna.',
     techStack: [
       'Python',
       'Scikit-learn',
@@ -120,7 +120,7 @@ export const projectsData: Project[] = [
     githubUrl:
       'https://github.com/AlexDaPiggie/Watch_Price_Prediction_Pipeline',
     bullets: [
-      'Built an end-to-end regression pipeline to evaluate the secondary-market prices of Swiss watches, achieving a 0.94 R² score on log-transformed prices.',
+      'Built an end-to-end regression pipeline to evaluate secondary-market prices of Swiss watches on log-transformed prices.',
       'Engineered & selected new features by using Regex to extract signals from watches’ specifications, TF-IDF to flag the important keywords, and Ordinal Encoding highlights how condition & rarity affect the prices.',
       'Handled the skewed price distribution between entry-level and luxury watches by using different log-scale metrics (R², RMSE, MAE).',
       'Benchmarked many ML models (Linear Regression, Logistic Regression, Random Forest, XGBoost, Extra Trees, Gradient Boosting…).',
