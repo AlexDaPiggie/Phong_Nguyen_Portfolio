@@ -37,61 +37,61 @@ export const Contact: React.FC = () => {
         </div>
 
         <div className="contact-card">
-          <div className="contact-main">
+          <div className="contact-header">
             <h3 className="contact-heading">Let's connect</h3>
             <p className="contact-subtext">
               {profileData.availability}
             </p>
+          </div>
 
-            <div className="contact-info-list">
-              <div className="contact-info-item">
-                <span className="info-icon-wrapper">
-                  <EmailIcon size={16} className="icon-dark" />
-                </span>
-                <div>
-                  <div className="info-label">Email</div>
-                  <a href={`mailto:${profileData.email}`} className="info-value">
-                    {profileData.email}
-                  </a>
-                </div>
-                <button className="copy-btn" onClick={copyEmail} title="Copy email to clipboard">
-                  {copied ? (
-                    <>
-                      <CheckIcon size={13} /> Copied
-                    </>
-                  ) : (
-                    <>
-                      <CopyIcon size={13} /> Copy
-                    </>
-                  )}
-                </button>
+          <div className="contact-info-grid">
+            <div className="contact-info-item">
+              <span className="info-icon-wrapper">
+                <EmailIcon size={18} className="icon-dark" />
+              </span>
+              <div className="info-content">
+                <div className="info-label">Email</div>
+                <a href={`mailto:${profileData.email}`} className="info-value" title={profileData.email}>
+                  {profileData.email}
+                </a>
               </div>
+              <button className="copy-btn" onClick={copyEmail} title="Copy email to clipboard">
+                {copied ? (
+                  <>
+                    <CheckIcon size={13} /> Copied
+                  </>
+                ) : (
+                  <>
+                    <CopyIcon size={13} /> Copy
+                  </>
+                )}
+              </button>
+            </div>
 
-              <div className="contact-info-item">
-                <span className="info-icon-wrapper">
-                  <PhoneIcon size={16} className="icon-dark" />
-                </span>
-                <div>
-                  <div className="info-label">Phone</div>
-                  <a href={`tel:${profileData.phone}`} className="info-value">
-                    {profileData.phone}
-                  </a>
-                </div>
+            <div className="contact-info-item">
+              <span className="info-icon-wrapper">
+                <PhoneIcon size={18} className="icon-dark" />
+              </span>
+              <div className="info-content">
+                <div className="info-label">Phone</div>
+                <a href={`tel:${profileData.phone}`} className="info-value">
+                  {profileData.phone}
+                </a>
               </div>
+            </div>
 
-              <div className="contact-info-item">
-                <span className="info-icon-wrapper">
-                  <LocationIcon size={16} className="icon-dark" />
-                </span>
-                <div>
-                  <div className="info-label">Location</div>
-                  <span className="info-value">{profileData.location}</span>
-                </div>
+            <div className="contact-info-item">
+              <span className="info-icon-wrapper">
+                <LocationIcon size={18} className="icon-dark" />
+              </span>
+              <div className="info-content">
+                <div className="info-label">Location</div>
+                <span className="info-value">{profileData.location}</span>
               </div>
             </div>
           </div>
 
-          <div className="contact-actions-panel">
+          <div className="contact-actions-grid">
             <a
               href="/CV_PhongNguyen.pdf"
               download="CV_PhongNguyen.pdf"
@@ -101,10 +101,10 @@ export const Contact: React.FC = () => {
                 <DownloadIcon size={20} className="icon-dark" />
               </div>
               <div className="action-card-text">
-                <strong>Download Official Resume</strong>
-                <span>PDF format (CV_PhongNguyen.pdf)</span>
+                <strong>Download Resume</strong>
+                <span>CV_PhongNguyen.pdf</span>
               </div>
-              <DownloadIcon size={16} className="action-arrow" />
+              <DownloadIcon size={15} className="action-arrow" />
             </a>
 
             <a
@@ -118,7 +118,7 @@ export const Contact: React.FC = () => {
               </div>
               <div className="action-card-text">
                 <strong>Connect on LinkedIn</strong>
-                <span>View professional network</span>
+                <span>View Profile</span>
               </div>
               <ExternalLinkIcon size={15} className="action-arrow" />
             </a>
@@ -133,8 +133,8 @@ export const Contact: React.FC = () => {
                 <GitHubIcon size={20} className="icon-dark" />
               </div>
               <div className="action-card-text">
-                <strong>Explore GitHub Repositories</strong>
-                <span>github.com/AlexDaPiggie</span>
+                <strong>Explore GitHub</strong>
+                <span>@AlexDaPiggie</span>
               </div>
               <ExternalLinkIcon size={15} className="action-arrow" />
             </a>
