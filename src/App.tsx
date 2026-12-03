@@ -4,6 +4,9 @@ import { Ridge } from './components/Ridge';
 import { Interests } from './components/Interests';
 import { SelectedWork } from './components/SelectedWork';
 import { MoreProjects } from './components/MoreProjects';
+import { Skills } from './components/Skills';
+import { Education } from './components/Education';
+import { About } from './components/About';
 
 export const App = () => (
   <>
@@ -14,6 +17,9 @@ export const App = () => (
       <Interests />
       <SelectedWork />
       <MoreProjects />
+      <Skills />
+      <Education />
+      <About />
     </main>
   </>
 );

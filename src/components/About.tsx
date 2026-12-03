@@ -1,59 +1,41 @@
-import React from 'react';
+import { useEffect, useState } from 'react';
 import { profileData } from '../data/profile';
-import { CodeIcon, CpuIcon, ServerIcon } from './Icons';
 
-export const About: React.FC = () => {
+export const About = () => {
+  const [copy, setCopy] = useState<'Copy email' | 'Copied' | 'Copy failed'>('Copy email');
+
+  useEffect(() => {
+    if (copy === 'Copy email') return;
+    const timer = setTimeout(() => setCopy('Copy email'), 2000);
+    return () => clearTimeout(timer);
+  }, [copy]);
+
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(profileData.email);
+      setCopy('Copied');
+    } catch {
+      setCopy('Copy failed');
+    }
+  };
+
   return (
-    <section className="section section-alt" id="about">
-      <div className="container">
-        <div className="section-header">
-          <span className="section-badge">Background</span>
-          <h2 className="section-title">Summary & Philosophy</h2>
-          <p className="section-desc">
-            Focused on building clean, practical engineering solutions with verified benchmarks.
-          </p>
-        </div>
-
-        <div className="about-grid">
-          <div className="about-card">
-            <div className="about-card-icon">
-              <ServerIcon size={20} className="icon-dark" />
-            </div>
-            <h3 className="about-card-title">Production AI & RAG</h3>
-            <p className="about-card-text">
-              Building full-stack AI apps and fast RAG pipelines with hybrid search.
-            </p>
-          </div>
-
-          <div className="about-card">
-            <div className="about-card-icon">
-              <CpuIcon size={20} className="icon-dark" />
-            </div>
-            <h3 className="about-card-title">Machine Learning & Vision</h3>
-            <p className="about-card-text">
-              Training and fine-tuning computer vision and deep learning models on cloud GPUs.
-            </p>
-          </div>
-
-          <div className="about-card">
-            <div className="about-card-icon">
-              <CodeIcon size={20} className="icon-dark" />
-            </div>
-            <h3 className="about-card-title">Systems & First Principles</h3>
-            <p className="about-card-text">
-              Implementing ML algorithms from scratch in C++ with pybind11 Python bindings.
-            </p>
-          </div>
-        </div>
-
-        <div className="summary-list-card">
-          <h4 className="summary-list-title">Core Highlights</h4>
-          <ul className="summary-bullets">
-            {profileData.summaryBullets.map((bullet, idx) => (
-              <li key={idx}>{bullet}</li>
-            ))}
-          </ul>
-        </div>
+    <section className="w me" id="contact">
+      <img src="/phong.jpg" alt={profileData.name} loading="lazy" />
+      <div>
+        <h2>Hello, I'm {profileData.preferredName}.</h2>
+        <p>{profileData.about}</p>
+        <p className="mail">
+          <a href={`mailto:${profileData.email}`}>{profileData.email}</a>
+          <button type="button" onClick={copyEmail} aria-live="polite">
+            {copy}
+          </button>
+        </p>
+        <p className="plinks">
+          <a href={profileData.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href={profileData.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="/CV_PhongNguyen.pdf" download>Resume</a>
+        </p>
       </div>
     </section>
   );

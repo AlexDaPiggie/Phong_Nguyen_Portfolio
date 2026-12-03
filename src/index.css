@@ -53,7 +53,7 @@ h1 em { font: italic 500 1.13em var(--serif); letter-spacing: -.01em; }
 /* Interest-style rows */
 .loves { padding-block: 80px 90px; }
 .love { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 32px; align-items: baseline; padding-block: 26px; border-top: 1px solid var(--line); }
-.love h2 { font: italic 500 clamp(32px, 4vw, 50px)/1.1 var(--serif); letter-spacing: normal; }
+.love h2, .love h3 { font: italic 500 clamp(32px, 4vw, 50px)/1.1 var(--serif); letter-spacing: normal; }
 .love p { max-width: 46ch; font-weight: 400; color: var(--body); }
 
 /* Projects */
@@ -88,6 +88,22 @@ details li + li { margin-top: 4px; }
 .metric b { display: block; font-weight: 300; font-size: 36px; line-height: 1.2; color: var(--green); }
 .metric span { display: block; font-size: 14px; line-height: 1.45; }
 
+/* Skills and education */
+.list { padding-bottom: 90px; }
+.list > h2 { margin-bottom: 28px; }
+.school p { max-width: none; }
+.school .meta { font-size: 15px; }
+.school ul { margin-top: 8px; padding-left: 18px; font-size: 16px; font-weight: 400; color: var(--body); }
+
+/* About and contact */
+.me { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 56px; align-items: center; padding-block: 20px 100px; }
+.me img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 150px 150px 6px 6px; }
+.me p { max-width: 52ch; margin-top: 16px; }
+.mail { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+.mail a { overflow-wrap: anywhere; }
+.mail button { font: 400 14px Jost, sans-serif; color: inherit; background: none; border: 1px solid var(--green); border-radius: 5px; padding: 6px 14px; min-width: 112px; cursor: pointer; }
+.mail button:hover { border-color: var(--accent); color: var(--accent); }
+
 @media (max-width: 760px) {
   nav { grid-template-columns: 1fr; }
   .loc { display: none; }
@@ -107,6 +123,9 @@ details li + li { margin-top: 4px; }
   .feature:nth-of-type(even) .pic { order: 0; }
   .more { padding-block: 64px; }
   .row { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .list { padding-bottom: 64px; }
+  .me { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-bottom: 64px; }
+  .me img { max-width: 260px; margin-inline: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
