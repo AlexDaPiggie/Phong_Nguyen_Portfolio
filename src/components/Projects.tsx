@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { projectsData } from '../data/projects';
 import { ProjectCard } from './ProjectCard';
 
-type FilterType = 'all' | 'rag' | 'cv' | 'ml' | 'systems';
+type FilterType = 'all' | 'rag' | 'cv' | 'ml' | 'systems' | 'robotics';
 
 interface FilterOption {
   id: FilterType;
@@ -10,11 +10,12 @@ interface FilterOption {
 }
 
 const filterOptions: FilterOption[] = [
-  { id: 'all', label: 'All Projects (7)' },
+  { id: 'all', label: 'All Projects (8)' },
   { id: 'rag', label: 'RAG & GenAI (2)' },
   { id: 'cv', label: 'Computer Vision (2)' },
   { id: 'ml', label: 'Machine Learning (2)' },
   { id: 'systems', label: 'C++ & Systems (1)' },
+  { id: 'robotics', label: 'Robotics & Control (1)' },
 ];
 
 export const Projects: React.FC = () => {

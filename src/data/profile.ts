@@ -5,10 +5,7 @@ export const profileData: ProfileInfo = {
   preferredName: 'Phong',
   title: 'Computer Science Student & AI / ML Engineer',
   location: 'San Jose, CA, 95111',
-  availability:
-    'Available for Summer & Fall internships. Based in San Jose, CA (open to on-site in SF Bay Area or remote).',
   email: 'alexhoaiphong@gmail.com',
-  phone: '+1 (669)-786-0664',
   github: 'https://github.com/AlexDaPiggie',
   linkedin: 'https://www.linkedin.com/in/hoai-phong-nguyen-9367a4384/',
   summaryBullets: [

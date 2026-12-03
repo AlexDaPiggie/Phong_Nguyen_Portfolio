@@ -39,9 +39,9 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="project-link-btn primary-live-btn"
-                title="Open Live Website"
+                title={project.liveLabel ?? 'Open Live Website'}
               >
-                <span>Live Demo</span>
+                <span>{project.liveLabel ?? 'Live Demo'}</span>
                 <ExternalLinkIcon size={12} />
               </a>
             )}
@@ -51,9 +51,9 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="project-link-btn"
-                title="Club Guide"
+                title={project.guideLabel ?? 'Club Guide'}
               >
-                <span>Guide</span>
+                <span>{project.guideLabel ?? 'Guide'}</span>
                 <ExternalLinkIcon size={12} />
               </a>
             )}

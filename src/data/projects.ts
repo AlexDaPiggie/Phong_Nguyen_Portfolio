@@ -89,6 +89,36 @@ export const projectsData: Project[] = [
     ],
   },
   {
+    id: 'drone-simulation',
+    title: 'Quadcopter Drone Simulation From First Principles',
+    category: 'robotics',
+    categoryLabel: 'Robotics & Control',
+    keyMetric: 'Madgwick & EKF • Live IMU Hardware',
+    description:
+      'Quadcopter simulator with rigid-body dynamics, PID and LQR control, and attitude estimation that runs offline or live from an OpenCR board. Built with Kaung Thet Zaw at the Applied Engineering Research Lab.',
+    techStack: [
+      'Python',
+      'NumPy',
+      'Madgwick Filter',
+      'Extended Kalman Filter',
+      'OpenCR',
+      'Arduino',
+      'pytest',
+      'Sphinx',
+    ],
+    guideUrl: 'https://aerlab-deanza.github.io/Drone_Simulation/',
+    guideLabel: 'Docs',
+    liveUrl: 'https://www.youtube.com/watch?v=wJ4cVM0f4uc',
+    liveLabel: 'Video',
+    githubUrl: 'https://github.com/aerlab-deanza/Drone_Simulation',
+    bullets: [
+      'Implemented Euler angle math, Madgwick filter, and Extended Kalman Filter for attitude estimation.',
+      'Wrote OpenCR firmware and serial integration to run the filters live from a real IMU.',
+      'Built the simulation pipeline, flight trajectories, waypoint demo, and visualization.',
+      'Wrote the tests and documentation.',
+    ],
+  },
+  {
     id: 'watch-price-prediction',
     title: 'Swiss Watch Price Prediction Pipeline',
     category: 'ml',
@@ -157,7 +187,7 @@ export const projectsData: Project[] = [
     githubUrl:
       'https://github.com/AlexDaPiggie/Titanic_Survival_Prediction',
     notebookUrl:
-      'https://www.kaggle.com',
+      'https://www.kaggle.com/code/hoaiphongnguyen/how-to-solve-titanic-competition-82-5-leaderboard',
     bullets: [
       'Engineered passenger titles and socio-economic features with Target Encoding without data leakage.',
       'Benchmarked KNN, Random Forest, XGBoost, and LightGBM; fine-tuned models using custom Optuna objectives.',

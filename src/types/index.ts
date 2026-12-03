@@ -1,7 +1,7 @@
 export interface Project {
   id: string;
   title: string;
-  category: 'all' | 'rag' | 'cv' | 'ml' | 'systems';
+  category: 'all' | 'rag' | 'cv' | 'ml' | 'systems' | 'robotics';
   categoryLabel: string;
   keyMetric?: string;
   displayUrl?: string;
@@ -9,7 +9,9 @@ export interface Project {
   bullets: string[];
   techStack: string[];
   liveUrl?: string;
+  liveLabel?: string;
   guideUrl?: string;
+  guideLabel?: string;
   githubUrl: string;
   notebookUrl?: string;
 }
@@ -35,9 +37,7 @@ export interface ProfileInfo {
   title: string;
   targetRole?: string;
   location: string;
-  availability: string;
   email: string;
-  phone: string;
   github: string;
   linkedin: string;
   summaryBullets: string[];

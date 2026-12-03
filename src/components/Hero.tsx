@@ -3,7 +3,6 @@ import { profileData } from '../data/profile';
 import {
   LocationIcon,
   EmailIcon,
-  PhoneIcon,
   GitHubIcon,
   LinkedInIcon,
 } from './Icons';
@@ -29,10 +28,6 @@ export const Hero: React.FC = () => {
             <span className="meta-item">
               <EmailIcon className="icon-muted" size={15} />{' '}
               <a href={`mailto:${profileData.email}`}>{profileData.email}</a>
-            </span>
-            <span className="meta-item">
-              <PhoneIcon className="icon-muted" size={15} />{' '}
-              <a href={`tel:${profileData.phone}`}>{profileData.phone}</a>
             </span>
           </div>
 
