@@ -6,6 +6,11 @@ export interface Project {
   keyMetric?: string;
   displayUrl?: string;
   description: string;
+  summary: string;
+  metric: { value: string; caption: string };
+  image?: { src: string; alt: string; contain?: boolean };
+  featured?: number;
+  ridge?: { x: number; y: number; label: string; sub: string; href: string };
   bullets: string[];
   techStack: string[];
   liveUrl?: string;
@@ -41,6 +46,8 @@ export interface ProfileInfo {
   github: string;
   linkedin: string;
   summaryBullets: string[];
+  intro: string;
+  about: string;
   stats?: {
     label: string;
     value: string;

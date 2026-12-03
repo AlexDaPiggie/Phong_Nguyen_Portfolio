@@ -4,8 +4,8 @@ export const educationData: EducationItem[] = [
   {
     institution: 'De Anza College',
     degree: 'Bachelor of Computer Science',
-    period: '2026 – Present',
-    location: 'San Jose, CA, 95111',
+    period: '2026 - Present',
+    location: 'San Jose, CA',
     gpa: '4.0 / 4.0',
     highlights: [
       'President of Applied Engineering Club.',
@@ -15,7 +15,7 @@ export const educationData: EducationItem[] = [
   {
     institution: 'Ho Chi Minh City National University of Technology',
     degree: 'Bachelor of Computer Science',
-    period: '2024 – 2025',
+    period: '2024 - 2025',
     location: 'Ho Chi Minh City, Vietnam',
     gpa: '3.8 / 4.0',
     highlights: [
