@@ -12,18 +12,25 @@ Personal engineering portfolio website built with Vite, React, and TypeScript fe
 - **Linter**: Oxlint
 
 ## Project Structure
-- [`src/App.tsx`](src/App.tsx) - Main application component layout
-- [`src/data/projects.ts`](src/data/projects.ts) - Project data and technical metrics
-- [`src/data/skills.ts`](src/data/skills.ts) - Technical skills categories
-- [`src/data/education.ts`](src/data/education.ts) - Academic background and leadership
-- [`src/data/profile.ts`](src/data/profile.ts) - Bio and contact details
-- [`src/index.css`](src/index.css) - Design tokens, typography, and styling
+- [`src/App.tsx`](src/App.tsx) - Page layout, one component per section
+- [`src/components/`](src/components) - Header, hero, mountain, projects, skills, education and contact
+- [`src/lib/ridge.ts`](src/lib/ridge.ts) - Mountain geometry
+- [`src/data/`](src/data) - Profile, projects, skills, education and interests
+- [`src/index.css`](src/index.css) - Colors, typography and styling
+- [`public/img/`](public/img) - Project screenshots
+- [`tests/`](tests) - Content and geometry checks
 
 ## Local Development
 
 ```bash
 npm install
 npm run dev
+```
+
+Run checks:
+```bash
+node --test "tests/*.test.mjs"
+npm run lint
 ```
 
 Build for production:

@@ -4,12 +4,6 @@ export const projectsData: Project[] = [
   {
     id: 'deanza-chatbot',
     title: 'De Anza AI Assistant',
-    category: 'rag',
-    categoryLabel: 'RAG & GenAI',
-    keyMetric: '12 Models Benchmarked • Sub-second Latency',
-    displayUrl: 'dachatbot.com',
-    description:
-      'Full-stack RAG assistant answering student queries on course registration, financial aid, and transfer agreements with sub-second response times.',
     summary:
       'Hybrid retrieval chatbot for registration, financial aid and transfer questions.',
     metric: { value: '12', caption: 'models benchmarked on 150 student questions' },
@@ -48,12 +42,6 @@ export const projectsData: Project[] = [
   {
     id: 'linkedin-genai',
     title: 'Job Description Generator',
-    category: 'rag',
-    categoryLabel: 'RAG & GenAI',
-    keyMetric: '22 Models Benchmarked • Pydantic Zero-Hallucination',
-    displayUrl: 'linkedingenai.com',
-    description:
-      'Production GenAI web app converting brief prompts and uploaded files into structured, LinkedIn-ready job descriptions.',
     summary:
       'Turns short prompts and files into structured job descriptions with strict output schemas.',
     metric: { value: '22', caption: 'models benchmarked for quality and latency' },
@@ -84,12 +72,6 @@ export const projectsData: Project[] = [
   {
     id: 'rolex-finder',
     title: 'Rolex Finder',
-    category: 'cv',
-    categoryLabel: 'Computer Vision',
-    keyMetric: '100k+ Images Scraped • Modal L4 GPU',
-    displayUrl: 'rolexfinder.onrender.com',
-    description:
-      'End-to-end computer vision pipeline identifying Rolex models and reference IDs from user photos using deep learning and zero-shot matching.',
     summary:
       'Detection, tilt correction with PCA, and classification to find the closest model from a photo.',
     metric: { value: '100k+', caption: 'watch images scraped across 15 models' },
@@ -129,11 +111,6 @@ export const projectsData: Project[] = [
   {
     id: 'drone-simulation',
     title: 'Quadcopter Simulation',
-    category: 'robotics',
-    categoryLabel: 'Robotics & Control',
-    keyMetric: 'Madgwick & EKF • Live IMU Hardware',
-    description:
-      'Quadcopter simulator with rigid-body dynamics, PID and LQR control, and attitude estimation that runs offline or live from an OpenCR board. Built with Kaung Thet Zaw at the Applied Engineering Research Lab.',
     summary:
       'Euler angle math, Madgwick and Kalman filters, live from an OpenCR IMU. Built with Kaung Thet Zaw.',
     metric: { value: '0.16°', caption: 'peak Madgwick roll error in the 7 s demo' },
@@ -175,11 +152,6 @@ export const projectsData: Project[] = [
   {
     id: 'watch-price-prediction',
     title: 'Swiss Watch Pricing',
-    category: 'ml',
-    categoryLabel: 'Machine Learning',
-    keyMetric: 'Feature Engineering • Optuna Tuned',
-    description:
-      'End-to-end regression machine learning pipeline to evaluate secondary-market prices of luxury Swiss watches using Extra Trees and Optuna.',
     summary:
       'Feature engineering and a tuned Extra Trees model for second-hand watch prices.',
     metric: { value: '0.94', caption: 'R² on log prices' },
@@ -203,11 +175,6 @@ export const projectsData: Project[] = [
   {
     id: 'logistic-regression-cpp',
     title: 'Logistic Regression in C++',
-    category: 'systems',
-    categoryLabel: 'C++ & Systems',
-    keyMetric: '~98% Accuracy • Zero External ML Deps',
-    description:
-      'Handcrafted ML library in C++ using only standard math libraries, achieving ~98% accuracy and bridged to Python via pybind11.',
     summary:
       'Matrix math, cross-entropy and gradient descent written by hand, bridged to Python with pybind11.',
     metric: { value: '~98%', caption: 'test accuracy, no ML libraries' },
@@ -236,11 +203,6 @@ export const projectsData: Project[] = [
   {
     id: 'titanic-kaggle',
     title: 'Kaggle Titanic',
-    category: 'ml',
-    categoryLabel: 'Machine Learning',
-    keyMetric: '82.57% Accuracy • 30+ Upvotes on Kaggle',
-    description:
-      'Competitive ML classification pipeline predicting passenger survival with 82.57% test accuracy and custom Optuna tuning.',
     summary:
       'Leak-free target encoding and custom Optuna objectives, with a public walkthrough.',
     metric: { value: 'Top 2%', caption: 'rank 260 of 12,700+' },
@@ -274,11 +236,6 @@ export const projectsData: Project[] = [
   {
     id: 'fashion-mnist',
     title: 'Fashion MNIST',
-    category: 'cv',
-    categoryLabel: 'Computer Vision',
-    keyMetric: '91% Accuracy • HOG Feature Extraction',
-    description:
-      'Computer vision classification pipeline on 70,000 fashion articles, achieving 91% test accuracy using classical ML and HOG features.',
     summary:
       'HOG features, PCA and a tuned RBF support vector machine.',
     metric: { value: '91%', caption: 'test accuracy without deep learning' },

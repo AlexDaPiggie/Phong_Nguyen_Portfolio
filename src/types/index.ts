@@ -1,11 +1,6 @@
 export interface Project {
   id: string;
   title: string;
-  category: 'all' | 'rag' | 'cv' | 'ml' | 'systems' | 'robotics';
-  categoryLabel: string;
-  keyMetric?: string;
-  displayUrl?: string;
-  description: string;
   summary: string;
   metric: { value: string; caption: string };
   image?: { src: string; alt: string; contain?: boolean };
@@ -23,7 +18,6 @@ export interface Project {
 
 export interface SkillCategory {
   title: string;
-  icon: string;
   skills: string[];
 }
 
@@ -39,17 +33,10 @@ export interface EducationItem {
 export interface ProfileInfo {
   name: string;
   preferredName?: string;
-  title: string;
-  targetRole?: string;
   location: string;
   email: string;
   github: string;
   linkedin: string;
-  summaryBullets: string[];
   intro: string;
   about: string;
-  stats?: {
-    label: string;
-    value: string;
-  }[];
 }

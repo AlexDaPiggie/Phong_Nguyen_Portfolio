@@ -3,12 +3,10 @@ import type { SkillCategory } from '../types';
 export const skillsData: SkillCategory[] = [
   {
     title: 'Programming Languages',
-    icon: 'code',
     skills: ['Python', 'C++', 'SQL'],
   },
   {
     title: 'AI & Machine Learning',
-    icon: 'cpu',
     skills: [
       'Retrieval-Augmented Generation (RAG)',
       'Benchmark LLMs Performance',
@@ -28,7 +26,6 @@ export const skillsData: SkillCategory[] = [
   },
   {
     title: 'Backend & Cloud Tools',
-    icon: 'server',
     skills: [
       'FastAPI',
       'Supabase (PostgreSQL)',
